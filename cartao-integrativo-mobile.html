@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Cartão Mobile 9:16 | Douglas Franco</title>
+    <style>
+      :root {
+        --ink: #242321;
+        --muted: #606762;
+        --paper: #ffffff;
+        --cream: #f7efd9;
+        --mist: #f4faf8;
+        --line: #dbe7e2;
+        --green-deep: #063f38;
+        --coral: #e2554f;
+        --yellow: #efc642;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        color: var(--ink);
+        font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+        line-height: 1.32;
+        background: #eef5f2;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+
+      .sheet {
+        overflow: hidden;
+        width: min(100%, 432px);
+        aspect-ratio: 9 / 16;
+        margin: 0 auto;
+        background: var(--paper);
+        box-shadow: 0 24px 70px rgba(36, 35, 33, 0.16);
+      }
+
+      .hero {
+        position: relative;
+        isolation: isolate;
+        height: 296px;
+        overflow: hidden;
+        padding: 18px 18px 16px;
+        color: var(--paper);
+        background:
+          linear-gradient(125deg, rgba(6, 63, 56, 1) 0%, rgba(6, 63, 56, 0.98) 47%, rgba(6, 63, 56, 0.74) 100%),
+          var(--green-deep);
+      }
+
+      .brand {
+        position: relative;
+        z-index: 2;
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        margin-bottom: 18px;
+      }
+
+      .brand img {
+        width: 40px;
+        height: 45px;
+        border-radius: 6px;
+      }
+
+      .brand strong,
+      .brand span {
+        display: block;
+        line-height: 1.02;
+      }
+
+      .brand strong {
+        font-size: 15.5px;
+        font-weight: 800;
+      }
+
+      .brand span {
+        margin-top: 3px;
+        color: var(--cream);
+        font-size: 9.5px;
+        font-weight: 800;
+      }
+
+      .hero-text {
+        position: relative;
+        z-index: 2;
+        width: 238px;
+      }
+
+      .eyebrow {
+        color: var(--coral);
+        font-size: 8.8px;
+        font-weight: 800;
+        letter-spacing: 0;
+        text-transform: uppercase;
+      }
+
+      .hero .eyebrow {
+        color: var(--yellow);
+      }
+
+      h1 {
+        margin-top: 7px;
+        font-size: 28px;
+        font-weight: 800;
+        line-height: 1.02;
+        letter-spacing: 0;
+      }
+
+      .hero-copy {
+        margin-top: 8px;
+        color: var(--cream);
+        font-size: 10.3px;
+      }
+
+      .hero-actions {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        margin-top: 10px;
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 34px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        padding: 8px 12px;
+        color: var(--paper);
+        background: var(--coral);
+        font-size: 10.5px;
+        font-weight: 800;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+
+      .chip {
+        display: inline-flex;
+        min-height: 30px;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid rgba(247, 239, 217, 0.38);
+        border-radius: 8px;
+        padding: 7px 9px;
+        color: var(--cream);
+        background: rgba(36, 35, 33, 0.18);
+        font-size: 9px;
+        font-weight: 800;
+        white-space: nowrap;
+      }
+
+      .hero-photo {
+        position: absolute;
+        right: -8px;
+        bottom: 0;
+        z-index: 1;
+        width: 176px;
+        height: 238px;
+        border: 1px solid rgba(247, 239, 217, 0.18);
+        border-right: 0;
+        border-bottom: 0;
+        border-radius: 16px 0 0 0;
+        background: url("assets/site/douglas-mobile-portrait.jpg") 62% 42% / auto 118% no-repeat;
+        box-shadow: -8px -6px 18px rgba(36, 35, 33, 0.18);
+      }
+
+      .content {
+        display: grid;
+        gap: 7px;
+        padding: 8px 14px 7px;
+      }
+
+      .intro {
+        position: relative;
+        display: grid;
+        gap: 6px;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+        box-shadow: 0 8px 20px rgba(36, 35, 33, 0.08);
+      }
+
+      .intro-heading {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        grid-template-columns: 1fr 36px;
+        gap: 8px;
+        align-items: start;
+      }
+
+      .intro-heading img {
+        width: 36px;
+        height: 41px;
+        opacity: 0.28;
+      }
+
+      .intro h2 {
+        position: relative;
+        z-index: 1;
+        color: var(--green-deep);
+        font-size: 16px;
+        line-height: 1.08;
+      }
+
+      .intro p {
+        position: relative;
+        z-index: 1;
+        color: var(--muted);
+        font-size: 9px;
+      }
+
+      .reasons {
+        position: relative;
+        z-index: 1;
+        display: grid;
+        gap: 4px;
+      }
+
+      .reason {
+        display: grid;
+        grid-template-columns: 6px 1fr;
+        gap: 8px;
+        align-items: start;
+        padding: 7px 8px;
+        border-radius: 8px;
+        background: var(--mist);
+      }
+
+      .reason::before {
+        content: "";
+        width: 6px;
+        height: 6px;
+        margin-top: 4px;
+        border-radius: 999px;
+        background: var(--coral);
+      }
+
+      .reason strong,
+      .reason span {
+        display: block;
+      }
+
+      .reason strong {
+        color: var(--green-deep);
+        font-size: 9.3px;
+      }
+
+      .reason span {
+        margin-top: 1px;
+        color: var(--muted);
+        font-size: 8px;
+      }
+
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+      }
+
+      .step {
+        min-height: 64px;
+        padding: 7px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+      }
+
+      .step b {
+        display: inline-flex;
+        width: 24px;
+        height: 24px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        color: var(--cream);
+        background: var(--ink);
+        font-size: 9px;
+      }
+
+      .step strong {
+        display: block;
+        margin-top: 5px;
+        color: var(--green-deep);
+        font-size: 9.2px;
+        line-height: 1.08;
+      }
+
+      .step span {
+        display: block;
+        margin-top: 2px;
+        color: var(--muted);
+        font-size: 7.8px;
+      }
+
+      .cta {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 8px;
+        align-items: center;
+        padding: 9px 11px;
+        border-radius: 8px;
+        color: var(--paper);
+        background: var(--green-deep);
+      }
+
+      .cta strong {
+        display: block;
+        font-size: 11.2px;
+      }
+
+      .cta span {
+        display: block;
+        margin-top: 2px;
+        color: var(--cream);
+        font-size: 8.4px;
+      }
+
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 0 14px 7px;
+        color: var(--muted);
+        font-size: 8.6px;
+      }
+
+      .footer strong {
+        color: var(--green-deep);
+      }
+
+      @page {
+        size: 108mm 192mm;
+        margin: 0;
+      }
+
+      @media print {
+        body {
+          background: var(--paper);
+        }
+
+        .sheet {
+          width: 108mm;
+          height: 192mm;
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <article class="sheet">
+      <section class="hero">
+        <div class="brand">
+          <img src="assets/site/logo-symbol.png" width="322" height="362" alt="Símbolo Douglas Franco">
+          <div>
+            <strong>Douglas Franco</strong>
+            <span>CRP 05/62607</span>
+          </div>
+        </div>
+
+        <div class="hero-text">
+          <p class="eyebrow">Atendimento psicológico online</p>
+          <h1>Psicólogo online para adultos que precisam falar do que pesa.</h1>
+          <p class="hero-copy">
+            Escuta clínica por videochamada para adultos que atravessam angústias,
+            perdas ou conflitos nas relações.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="https://api.whatsapp.com/send?phone=5521965652485&amp;text=Ol%C3%A1,%20cheguei%20pelo%20cart%C3%A3o%20digital%20e%20gostaria%20de%20agendar%20uma%20primeira%20conversa.">Falar no WhatsApp</a>
+            <span class="chip">Online</span>
+          </div>
+        </div>
+
+        <div class="hero-photo" role="img" aria-label="Douglas Franco"></div>
+      </section>
+
+      <main class="content">
+        <section class="intro">
+          <div class="intro-heading">
+            <div>
+              <p class="eyebrow">Quando procurar</p>
+              <h2>Quando algo pesa, insiste ou volta a doer.</h2>
+            </div>
+            <img src="assets/site/logo-symbol.png" width="322" height="362" alt="">
+          </div>
+          <p>
+            A primeira conversa pode começar pelo que estiver mais presente agora,
+            sem precisar chegar com tudo explicado.
+          </p>
+
+          <div class="reasons">
+            <div class="reason">
+              <p>
+                <strong>Angústias que ocupam espaço demais</strong>
+                <span>A mente acelera, o corpo sente e fica difícil encontrar repouso.</span>
+              </p>
+            </div>
+            <div class="reason">
+              <p>
+                <strong>Perdas e relações que pesam</strong>
+                <span>Lutos, vínculos e escolhas afetivas podem pedir elaboração.</span>
+              </p>
+            </div>
+            <div class="reason">
+              <p>
+                <strong>Histórias que parecem se repetir</strong>
+                <span>Alguns modos de sofrer voltam, mesmo quando há desejo de fazer diferente.</span>
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="steps" aria-label="Como começar">
+          <div class="step">
+            <b>01</b>
+            <strong>Mensagem inicial</strong>
+            <span>Consulte horários pelo WhatsApp.</span>
+          </div>
+          <div class="step">
+            <b>02</b>
+            <strong>Videochamada</strong>
+            <span>Sessão online com privacidade.</span>
+          </div>
+          <div class="step">
+            <b>03</b>
+            <strong>Continuidade</strong>
+            <span>Vocês avaliam se faz sentido seguir.</span>
+          </div>
+        </section>
+
+        <section class="cta">
+          <p>
+            <strong>Comece com uma primeira conversa online.</strong>
+            <span>Atendimento para adultos, por videochamada.</span>
+          </p>
+          <a class="button" href="https://api.whatsapp.com/send?phone=5521965652485&amp;text=Ol%C3%A1,%20cheguei%20pelo%20cart%C3%A3o%20digital%20e%20gostaria%20de%20agendar%20uma%20primeira%20conversa.">Falar no WhatsApp</a>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span><strong>Douglas Franco</strong> | Psicólogo online para adultos</span>
+        <span>WhatsApp: (21) 96565-2485</span>
+      </footer>
+    </article>
+  </body>
+</html>
